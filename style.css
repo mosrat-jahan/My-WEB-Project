@@ -1,0 +1,165 @@
+/* ১. বেসিক রিসেট */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fff;
+    color: #111827;
+}
+
+/* ২. নেভিগেশন বার */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 20px 5%;
+    position: sticky;
+    top: 0;
+    border-bottom: 1px solid #ddd;
+    z-index: 1000;
+}
+
+.logo {
+    color: #2563EB;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #2563EB;
+}
+
+/* ৩. সাধারণ সেকশন ডিজাইন */
+.section-padding {
+    padding: 60px 10%;
+}
+
+.bg-light {
+    background-color: #F9FAFB;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    color: #2563EB;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #ddd;
+    display: inline-block;
+}
+
+/* ৪. হোম সেকশন */
+.hero-section {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #F3F4F6;
+}
+
+.hero-section h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #2563EB;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* ৫. গ্রিড লেআউট (About & Team) */
+.about-container, .team-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap; /* জায়গা না হলে নিচে নামবে */
+}
+
+.about-box, .card {
+    flex: 1;
+    min-width: 280px;
+    max-width: 400px;
+    padding: 25px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* টিম কার্ড স্পেশাল */
+.card {
+    border-bottom: 5px solid #2563EB;
+}
+
+.role {
+    color: #2563EB;
+    font-weight: bold;
+    display: block;
+    margin: 10px 0;
+}
+
+.info-list {
+    list-style: none;
+    text-align: left;
+    padding-left: 20px;
+}
+
+/* ৬. ফুটার */
+footer {
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* =========================================
+   ৭. MEDIA QUERY (মোবাইলের জন্য)
+   ========================================= */
+@media (max-width: 768px) {
+    
+    /* মোবাইল মেনু সোজা নিচে নামবে */
+    .navbar {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .nav-links {
+        margin-top: 15px;
+        font-size: 14px;
+    }
+
+    /* বক্সগুলো নিচে নিচে আসবে */
+    .about-container, .team-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* লেখার সাইজ ছোট হবে */
+    .hero-section h1 {
+        font-size: 28px;
+    }
+}
